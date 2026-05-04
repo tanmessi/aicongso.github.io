@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tạo bản nháp biên bản họp</title>
+  <meta name="description" content="Nhập ghi chú cuộc họp để tạo bản nháp biên bản có cấu trúc.">
+  <link rel="canonical" href="https://nhatky-aicongso.vn/cong-cu/bien-ban-hop.html">
+  <meta property="og:title" content="Tạo bản nháp biên bản họp">
+  <meta property="og:description" content="Nhập ghi chú cuộc họp để tạo bản nháp biên bản có cấu trúc.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nhatky-aicongso.vn/cong-cu/bien-ban-hop.html">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <script defer src="../assets/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">✦</span><span>Nhật ký AI Công Sở</span></a>
+    <button class="nav-toggle" aria-label="Mở menu" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav"><a href="/">Trang chủ</a><a href="/bai-viet/">Bài viết</a><a href="/cong-cu/bao-cao-cong-viec.html">Công cụ</a><a href="/ve-toi.html">Về tôi</a><a href="/newsletter.html">Nhận bản tin</a></nav>
+  </header>
+  <main><section class="tool-page"><p class="eyebrow">Công cụ miễn phí trong blog</p><h1>Tạo bản nháp biên bản họp</h1><p class="lead">Nhập ghi chú cuộc họp để tạo bản nháp biên bản có cấu trúc.</p><div class="ad-slot">Vị trí quảng cáo trên trang công cụ</div><div class="tool-box"><div class="form-grid"><label>Thời gian<input id="time" placeholder="08:30 ngày ..."></label><label>Địa điểm/hình thức<input id="place" placeholder="Phòng họp / trực tuyến"></label></div><label>Thành phần tham dự<textarea id="people" placeholder="Mỗi người hoặc nhóm một dòng"></textarea></label><label>Nội dung cuộc họp<textarea id="content" placeholder="Các ý chính đã trao đổi"></textarea></label><label>Kết luận<textarea id="conclusion" placeholder="Các kết luận chính"></textarea></label><label>Nhiệm vụ, đầu mối, thời hạn<textarea id="tasks" placeholder="Ai làm gì, hạn khi nào"></textarea></label><div class="copy-row"><button class="btn" onclick="meetingTool()">Tạo biên bản</button><button class="btn secondary" onclick="copyText('output')">Sao chép</button></div><div id="output" class="output">Kết quả sẽ hiển thị tại đây.</div></div></section></main>
+  <footer class="site-footer">
+    <div>
+      <strong>Nhật ký AI Công Sở</strong>
+      <p>Một blog cá nhân ghi chép cách dùng AI để làm việc hành chính, văn phòng, báo cáo, biên bản và soạn thảo nhẹ đầu hơn.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/ve-toi.html">Về tôi</a>
+      <a href="/lien-he.html">Liên hệ</a>
+      <a href="/chinh-sach-bao-mat.html">Bảo mật</a>
+      <a href="/mien-tru-trach-nhiem.html">Miễn trừ trách nhiệm</a>
+    </div>
+  </footer>
+</body>
+</html>

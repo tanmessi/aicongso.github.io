@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tạo bản nháp báo cáo công việc</title>
+  <meta name="description" content="Công cụ nhỏ giúp biến gạch đầu dòng thành bản nháp báo cáo tuần hoặc tháng.">
+  <link rel="canonical" href="https://nhatky-aicongso.vn/cong-cu/bao-cao-cong-viec.html">
+  <meta property="og:title" content="Tạo bản nháp báo cáo công việc">
+  <meta property="og:description" content="Công cụ nhỏ giúp biến gạch đầu dòng thành bản nháp báo cáo tuần hoặc tháng.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nhatky-aicongso.vn/cong-cu/bao-cao-cong-viec.html">
+  
+  <!-- Đường dẫn ../assets/ là chính xác vì tệp này nằm trong thư mục con -->
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <script defer src="../assets/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">✦</span><span>Nhật ký AI Công Sở</span></a>
+    <!-- Đã đồng bộ sự kiện mở menu trên điện thoại giống với trang chủ -->
+    <button class="nav-toggle" aria-label="Mở menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    <nav id="mainNav">
+      <a href="/">Trang chủ</a>
+      <a href="/bai-viet/">Bài viết</a>
+      <a href="/cong-cu/bao-cao-cong-viec.html">Công cụ</a>
+      <a href="/ve-toi.html">Về tôi</a>
+      <a href="/newsletter.html">Nhận bản tin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tool-page">
+      <p class="eyebrow">Công cụ miễn phí trong blog</p>
+      <h1>Tạo bản nháp báo cáo công việc</h1>
+      <p class="lead">Công cụ nhỏ giúp biến gạch đầu dòng thành bản nháp báo cáo tuần hoặc tháng.</p>
+      
+      <div class="ad-slot" style="margin-bottom: 34px;">
+        Vị trí quảng cáo trên trang công cụ
+      </div>
+      
+      <div class="tool-box">
+        <div class="form-grid">
+          <label>
+            Đơn vị/bộ phận
+            <input id="unit" placeholder="Ví dụ: Phòng Hành chính">
+          </label>
+          <label>
+            Người thực hiện
+            <input id="name" placeholder="Họ tên">
+          </label>
+        </div>
+        
+        <label>
+          Thời gian báo cáo
+          <input id="period" placeholder="Tuần 18/2026 hoặc tháng 5/2026">
+        </label>
+        
+        <label>
+          Việc đã làm
+          <textarea id="done" placeholder="Mỗi ý một dòng"></textarea>
+        </label>
+        
+        <label>
+          Khó khăn, vướng mắc
+          <textarea id="issues" placeholder="Mỗi ý một dòng"></textarea>
+        </label>
+        
+        <label>
+          Kiến nghị, đề xuất
+          <textarea id="proposals" placeholder="Mỗi ý một dòng"></textarea>
+        </label>
+        
+        <label>
+          Nhiệm vụ thời gian tới
+          <textarea id="next" placeholder="Mỗi ý một dòng"></textarea>
+        </label>
+        
+        <div class="copy-row">
+          <!-- Các nút gọi hàm từ file main.js -->
+          <button class="btn" onclick="reportTool()">Tạo bản nháp</button>
+          <button class="btn secondary" onclick="copyText('output')">Sao chép</button>
+        </div>
+        
+        <div id="output" class="output">Kết quả sẽ hiển thị tại đây.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Nhật ký AI Công Sở</strong>
+      <p>Một blog cá nhân ghi chép cách dùng AI để làm việc hành chính, văn phòng, báo cáo, biên bản và soạn thảo nhẹ đầu hơn.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/ve-toi.html">Về tôi</a>
+      <a href="/lien-he.html">Liên hệ</a>
+      <a href="/chinh-sach-bao-mat.html">Bảo mật</a>
+      <a href="/mien-tru-trach-nhiem.html">Miễn trừ trách nhiệm</a>
+    </div>
+  </footer>
+</body>
+</html>
